@@ -1,3 +1,5 @@
+![404 Reports](docs/images/banner.svg)
+
 # experius/module-pagenotfound
 
 Magento 2 module **Experius_PageNotFound** that logs storefront 404 (no-route) requests, surfaces them in the Magento admin, and lets merchants configure redirects (301) or a 410 Gone response. Hit counts, last visited date, and store view are stored so teams can prioritize fixes. Redirect lists can be imported for migrations or bulk cleanup.

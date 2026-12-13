@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="404 Reports — Log storefront 404s, prioritize in admin, set 301 or 410 redirects.">
+  <title>404 Reports</title>
+  <rect x="0" y="0" width="1280" height="320" rx="24" fill="#E3E3D6"/>
+  <g font-family="'NB International Pro', Manrope, 'Helvetica Neue', Helvetica, Arial, sans-serif" fill="#0F0F10">
+    <text x="72" y="104" font-family="'DM Mono', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="15" letter-spacing="2.4" fill="#0F0F10" fill-opacity="0.64">EXPERIUS · MAGENTO 2 MODULE</text>
+    <text x="72" y="182" font-size="64" font-weight="700" letter-spacing="-1.28">404 Reports</text>
+    <text x="72" y="236" font-family="Manrope, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" font-weight="400" fill="#0F0F10" fill-opacity="0.64">Log storefront 404s, prioritize in admin, set 301 or 410 redirects.</text>
+  </g>
+  <g transform="translate(1000 64)">
+    <rect x="0" y="0" width="192" height="192" rx="24" fill="#FFFFFF" stroke="#0F0F10" stroke-opacity="0.1" stroke-width="1.5"/>
+    <g fill="none" stroke="#0F0F10" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M 52 48 L 104 48 L 148 92 L 148 152 L 52 152 L 52 48 Z"/>
+      <path d="M 104 48 L 104 92 L 148 92" stroke-opacity="0.64"/>
+      <path d="M 72 112 L 128 168" stroke-opacity="0.64"/>
+      <path d="M 128 112 L 72 168" stroke-opacity="0.64"/>
+    </g>
+  </g>
+</svg>
